@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPI</title>
+    <link rel="stylesheet" href="./src/css/style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar__logo">
+            <img src="./src/img/utero.png" alt="logo" class="navbar__logo-icon">
+            <a href="index.html" class="navbar__logo-title">Calculadora Prenatal</a>
+        </div>
+
+        <ul class="navbar__links">
+            <li>
+                <img src="./src/img/home.png" alt="home icon" class="navbar__links-icon">
+                <a href="index.html" class="navbar__links-text" style="font-weight: bold;">Inicio</a>
+            </li>
+            <li>
+                <img src="./src/img/library.png" alt="resources icon" class="navbar__links-icon">
+                <a href="recursos.html" class="navbar__links-text">Recursos</a>
+            </li>
+            <li>
+                <img src="./src/img/config.png" alt="settings icon" class="navbar__links-icon">
+                <a href="configuracion.html" class="navbar__links-text">Configuración</a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <main>
+        <section class="container">
+            <div class="container__left">
+                <div class="container__card">
+                    <img class="container__card-figure" src="./src/img/ecografo.png" alt="ecografías icon">
+                    <h1 class="container__card-title">Ecografías</h1>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">Precoz</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">Doppler</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">Morfológica</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">Crecimiento</p>
+                    </div>
+                </div>
+
+                <div class="container__card">
+                    <img class="container__card-figure" src="./src/img/examenes.png" alt="ecografías icon">
+                    <h1 class="container__card-title">Exámenes</h1>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">2da batería</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">PTGO</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">3ra batería</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">Cultivo EGB</p>
+                    </div>
+                </div>
+
+                <div class="container__card">
+                    <img class="container__card-figure" src="./src/img/vacuna.png" alt="ecografías icon">
+                    <h1 class="container__card-title">Vacunas</h1>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">Influenza</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">DTPA</p>
+                    </div>
+                    <div class="container__card-info-switch">
+                        <p class="container__card-info-text">Es Rh(-)</p>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="toggle" />
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">RHOGAM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container__center">
+                <div class="container__center-inner">
+                    <div class="container__card-horizontal">
+                        <div class="container__card-horizontal-left">
+                            <img class="container__card-figure" src="./src/img/farmaco.png" alt="ecografías icon">
+                            <h1 class="container__card-title">Fármacos</h1>
+                        </div>
+                        <div class="container__card-horizontal-right">
+                            <div class="container__card-info">
+                                <p class="container__card-info-text">Fin ácido fólico</p>
+                            </div>
+                            <div class="container__card-info">
+                                <p class="container__card-info-text">Fin AAS</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container__card-horizontal">
+                        <div class="container__card-horizontal-left">
+                            <img class="container__card-figure" src="./src/img/ecografo.png" alt="ecografías icon">
+                            <h1 class="container__card-title">Beneficios</h1>
+                        </div>
+                        <div class="container__card-horizontal-right">
+                            <div class="container__card-info">
+                                <p class="container__card-info-text">Asignación</p>
+                            </div>
+                            <div class="container__card-info">
+                                <p class="container__card-info-text">Licencia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container__right">
+                 <div class="container__right-card">
+                    <img class="container__card-figure" src="./src/img/examenes.png" alt="ecografías icon">
+                    <h1 class="container__card-title">Próximo control</h1>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">00 días</p>
+                    </div>
+                    <div class="container__card-info">
+                        <p class="container__card-info-text">dd/mm/aaaa</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </section>
+
+    </main>
+</body>
+
+</html>
